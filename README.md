@@ -1,0 +1,1 @@
+This is a simple extension available in Russian and English. It parses responses into separate pages, much like in a visual novel. Character responses should be enclosed within tags and accompanied by emotions. While you can upload images for character responses, it is not mandatory; if no image is provided, the character's initials will be displayed instead.
